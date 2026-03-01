@@ -1,0 +1,6 @@
+Para obtener las matrices:
+
+import numpy as np
+
+data = np.load('file.npy')
+print(data.shape, data.dtype)
